@@ -1,0 +1,26 @@
+erDiagram
+    CUSTOMERS ||--o{ ORDERS : places
+    ORDERS ||--|{ ORDER_ITEMS : contains
+    PRODUCTS ||--o{ ORDER_ITEMS : "appears on"
+
+    CUSTOMERS {
+        int customer_id PK
+        string name
+        string email
+        string city
+    }
+    ORDERS {
+        int order_id PK
+        date order_date
+        int customer_id FK
+    }
+    PRODUCTS {
+        int product_id PK
+        string name
+        decimal price
+    }
+    ORDER_ITEMS {
+        int order_id PK, FK
+        int product_id PK, FK
+        int quantity
+    }
