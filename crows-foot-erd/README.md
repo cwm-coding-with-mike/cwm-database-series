@@ -2,7 +2,7 @@
 
 Files from the video **Crow's Foot ER Diagrams Explained (+ Free Tools to Draw Them)**.
 
-📺 Watch: _(add the video link here)_
+📺 Watch: https://www.youtube.com/watch?v=fQE77O53o7E
 
 ## The example: a small online store
 
