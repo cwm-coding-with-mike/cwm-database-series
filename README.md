@@ -19,7 +19,7 @@ _More folders will be added as new videos come out._
 
 ## Watch the series
 
-📺 YouTube: **Coding With Mike** _(add your channel link here)_
+📺 YouTube: **Coding With Mike** https://www.youtube.com/@cwm-codingwithmike/videos
 
 If these files helped, consider subscribing and giving the repo a ⭐.
 
